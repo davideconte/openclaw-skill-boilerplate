@@ -115,9 +115,9 @@ Add your tool to the `## Tools` section of `SKILL.md` so the AI agent knows how 
 ### 3. Build
 
 ```bash
-npm run build        # Compile TypeScript
-npm run typecheck    # Type check only
-npm run dev          # Watch mode
+npm run build        # Compile TypeScript 1111111111111
+npm run typecheck    # Type check only    2222222222222
+npm run dev          # Watch mode         3333333333333
 ```
 
 ## Publishing to ClaWHub
